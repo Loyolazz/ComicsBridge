@@ -1,0 +1,19 @@
+{
+  "name": "ComicsBridge",
+  "short_name": "ComicsBridge",
+  "description": "Leitor bilíngue de HQs para estudar inglês com arquivos CBZ, CBR ou PDF.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#19192e",
+  "theme_color": "#19192e",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
